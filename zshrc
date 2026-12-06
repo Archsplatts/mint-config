@@ -38,7 +38,7 @@ bindkey '^[[3~' delete-char
 bindkey '^[[1;5C' forward-word 
 bindkey '^[[1;5D' backward-word   
   
-source /usr/share/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh
-source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh   
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh   
 
 eval "$(starship init zsh)"
