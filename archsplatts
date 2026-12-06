@@ -25,7 +25,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[1/6] Mise à jour${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo apt update && sudo apt full-upgrade
+sudo apt update && sudo apt full-upgrade -y
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[2/6] Installation des paquets${NC}"
@@ -54,11 +54,11 @@ PKGS=(
 
 sudo nala install -y "${PKGS[@]}"
 
-chsh -s /bin/zsh
+chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 cd "$HOME/mint-config/"
 
-sudo apt install -y epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
+sudo apt install -y ./epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[3/6] Debloat${NC}"
@@ -70,7 +70,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[4/6] Flatpak${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo flatpak install com.discordapp.Discord/x86_64/stable
+sudo flatpak install -y com.discordapp.Discord/x86_64/stable
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[5/6] Copie des dotfiles${NC}"
@@ -99,7 +99,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[6/6] Nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo apt autoremove
+sudo apt autoremove -y
 sudo rm -rf "$HOME/mint-config"
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
