@@ -58,7 +58,7 @@ chsh -s /bin/zsh
 
 cd "$HOME/mint-config/"
 
-sudo nala install -y epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
+sudo apt install -y epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[3/6] Debloat${NC}"
