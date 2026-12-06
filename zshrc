@@ -10,6 +10,7 @@ alias search="nala search"
 alias update="sudo nala update && sudo nala upgrade"
 
 #   UTILS
+alias bat="batcat"
 alias batz="bat $HOME/.zshrc"
 alias c="clear"
 alias cdt="cd $HOME/Téléchargements"
