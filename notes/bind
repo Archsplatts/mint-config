@@ -1,0 +1,20 @@
+firefox https://search.brave.com/ask
+Super+a 
+
+.scripts/update
+Super+u
+
+.config/rofi/scripts/powermenu
+Super+p
+
+rofi -show drun -config .config/rofi/gnome-menu.rasi
+Super+d
+
+.config/rofi/scripts/help
+Super+h
+
+xfce4-terminal -x micro
+Super+w
+
+xfce4-settings-manager
+Super+c
