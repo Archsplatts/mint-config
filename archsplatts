@@ -15,7 +15,7 @@ echo -e "${VERT}▄▀█▄██▄█▀  ▄▀███▄▄██ ██�
 echo -e "${VERT}                              ██                         ${NC}"
 echo -e "${VERT}                              ▀                          ${NC}"
 
-echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts Linux Mint!${NC}\n"
+echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts Linux Mint 27!${NC}\n"
 
 if [ -t 0 ]; then
     read -p "Appuyez sur Entrée pour continuer... "
