@@ -104,6 +104,7 @@ echo -e "${JAUNE}[7/7] Nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo apt autoremove -y
+
 cd "$HOME"
 sudo rm -rf "$HOME/mint-config"
 
