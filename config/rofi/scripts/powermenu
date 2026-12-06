@@ -6,10 +6,10 @@ CHOSEN=$(echo -e "$OPTIONS" | rofi -dmenu -p "Power Menu" -theme "$HOME/.config/
 
 case "$CHOSEN" in
     "")
-        loginctl poweroff
+        systemctl poweroff
         ;;
     "")
-        loginctl reboot
+        systemctl reboot
         ;;
 	"")
 		xflock4
