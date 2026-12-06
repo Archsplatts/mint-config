@@ -82,6 +82,7 @@ cd "$HOME/mint-config/"
 cp -r config/* "$HOME/.config/"
 cp -r notes/* "$HOME/Notes/"
 cp catppuccin-mocha.theme "$HOME/.local/share/xfce4/terminal/colorschemes"
+cp snowflakes.jpg "$HOME/Images/Wallpapers/"
 cp update "$HOME/.scripts"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
