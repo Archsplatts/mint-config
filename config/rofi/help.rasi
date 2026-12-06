@@ -30,7 +30,7 @@ inputbar {
 listview {
     border: 0;
     columns: 1;
-    lines: 13;
+    lines: 9;
     padding: 2px 0px 0px;
     scrollbar: false;
     spacing: 6px;
