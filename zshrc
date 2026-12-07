@@ -7,7 +7,7 @@ alias add="sudo nala install -y"
 alias clean="sudo apt autoremove"
 alias del="sudo nala purge"
 alias search="nala search"
-alias update="sudo nala update && sudo nala upgrade"
+alias update="sudo apt update && sudo apt upgrade"
 
 #   UTILS
 alias bat="batcat"
