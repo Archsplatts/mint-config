@@ -32,7 +32,8 @@ echo -e "${JAUNE}[2/7] Installation des paquets${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo apt install -y nala
-sudo nala fetch
+sudo nala fetch --country FR --https-only
+sudo nala update
 
 PKGS=(
 	"audacity" 
