@@ -1,0 +1,8 @@
+# Source de logiciels (APT)
+
+Principal (Adrien) : https://mirrors.univ-reims.fr/mint
+Base (Resolute) : https://ubuntu.univ-reims.fr/ubuntu
+
+# Nala
+sudo nala fetch --country FR --https-only
+(sélectionner les trois premiers)
