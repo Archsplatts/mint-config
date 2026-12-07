@@ -1,2 +1,2 @@
 #!/bin/bash
-sudo xfce4-terminal -x bash -c "sudo nala update && sudo nala upgrade; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1;"
+xfce4-terminal -x bash -c "sudo nala update && sudo nala upgrade; echo; echo 'Appuyer sur une touche pour quitter...'; read -sn1;"
