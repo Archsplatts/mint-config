@@ -42,6 +42,7 @@ PKGS=(
 	"chromium" 
 	"du-dust" 
 	"eza"
+	"foliate"
 	"gammastep"
 	"gimp"
 	"micro" 
@@ -104,7 +105,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[6/7] Debloat${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo nala remove -y celluloid fingwit hypnotix mintchat 
+sudo nala remove -y celluloid fingwit hypnotix mintchat xepub
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}[7/7] Nettoyage${NC}"
