@@ -91,9 +91,9 @@ cd "$HOME/mint-config/"
 
 cp -r config/* "$HOME/.config/"
 cp -r notes/* "$HOME/Notes/"
+cp -r scripts/* "$HOME/.scripts"
 cp catppuccin-mocha.theme "$HOME/.local/share/xfce4/terminal/colorschemes"
 cp snowflakes.jpg "$HOME/Images/Wallpapers/"
-cp update "$HOME/.scripts"
 cp zshrc "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
