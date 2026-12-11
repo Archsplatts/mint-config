@@ -22,13 +22,13 @@ if [ -t 0 ]; then
 fi   
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[1/7] Mise à jour${NC}"
+echo -e "${JAUNE}[1/8] Mise à jour${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo apt update && sudo apt upgrade -y
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[2/7] Installation des paquets${NC}"
+echo -e "${JAUNE}[2/8] Installation des paquets${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo apt install -y nala
@@ -52,6 +52,7 @@ PKGS=(
 	"rofi"
 	"starship"
 	"trash-cli"
+	"xfce4-clipman-plugin"
 	"zsh"
 	"zsh-autosuggestions"
 	"zsh-syntax-highlighting"
@@ -62,7 +63,7 @@ sudo nala install -y "${PKGS[@]}"
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[3/7] Pilote Epson${NC}"
+echo -e "${JAUNE}[3/8] Pilote Epson${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 cd "$HOME/mint-config/"
@@ -70,13 +71,20 @@ cd "$HOME/mint-config/"
 sudo apt install -y ./epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[4/7] Flatpak${NC}"
+echo -e "${JAUNE}[4/8] Flatpak${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo flatpak install -y com.discordapp.Discord/x86_64/stable
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[5/7] Copie des dotfiles${NC}"
+echo -e "${JAUNE}[5/8] Pare-feu${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+sudo ufw enable
+sudo systemctl enable ufw
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}[6/8] Copie des dotfiles${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 mkdir -p "$HOME/.config"
@@ -102,13 +110,13 @@ chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[6/7] Debloat${NC}"
+echo -e "${JAUNE}[7/8] Debloat${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo nala remove -y celluloid fingwit hypnotix mintchat xepub
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}[7/7] Nettoyage${NC}"
+echo -e "${JAUNE}[8/8] Nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo apt autoremove -y
