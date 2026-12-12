@@ -46,6 +46,7 @@ PKGS=(
 	"gammastep"
 	"gimp"
 	"micro" 
+	"mintupgrade"
 	"mpv" 
 	"papirus-icon-theme" 
 	"ranger"
