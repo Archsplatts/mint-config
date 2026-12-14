@@ -36,7 +36,7 @@
         {
             "type": "sound",
             "key": "├─󰕾 ",
-            "keyColor": "blue",
+            "keyColor": "blue"
         },
         {
             "type": "display",
@@ -56,7 +56,7 @@
 		{
 		    "type": "os",
 		    "key": "╭─󰣭 ", 
-		    "keyColor": "green",
+		    "keyColor": "green"
 		    
 		},
 		{
@@ -83,17 +83,17 @@
 		{
 		    "type": "terminal",
 		    "key": "├─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		    "type": "de",
 		    "key": "├─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		    "type": "wm",
 		    "key": "╰─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		 "type": "custom",
