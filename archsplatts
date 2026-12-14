@@ -49,7 +49,6 @@ PKGS=(
 	"mintupgrade"
 	"mpv" 
 	"papirus-icon-theme" 
-	"ranger"
 	"rofi"
 	"starship"
 	"trash-cli"
