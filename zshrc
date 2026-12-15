@@ -23,15 +23,6 @@ alias rm="trash -v"
 alias svl="systemctl list-unit-files --state=enabled"
 alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
-#   FLATPAK
-alias fpi="flatpak install"
-alias fpd="flatpak uninstall --delete-data"
-alias fpl="flatpak list"
-alias fpm="flatpak mask"
-alias fpo="flatpak uninstall --unused"
-alias fps="flatpak search"
-alias fpu="flatpak update"
-
 ## History file for zsh
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
