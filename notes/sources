@@ -6,5 +6,8 @@ Base (Resolute) : https://ubuntu.univ-reims.fr/ubuntu
 sudo nala fetch --country FR --https-only
 (sélectionner les trois premiers)
 
+# Discord
+https://discord.com/
+
 # Yazi
 https://github.com/sxyazi/yazi/releases
