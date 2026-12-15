@@ -1,11 +1,16 @@
-firefox https://search.brave.com/ask
-Super+a 
+xfce4-terminal -x btop
+
+thunar
+Super+d
 
 .scripts/update
 Super+u
 
 .config/rofi/scripts/powermenu
 Super+p
+
+xfce4-terminal
+Super+entrée
 
 rofi -show drun -config .config/rofi/gnome-menu.rasi
 Super+d
