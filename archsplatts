@@ -108,7 +108,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[6/6] Debloat & nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo nala remove -y celluloid fingwit hypnotix mintchat xepub
+sudo nala remove -y celluloid fingwit hypnotix mintchat mintinstall packagekit xepub
 
 sudo apt autoremove -y
 
