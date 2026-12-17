@@ -99,7 +99,6 @@ cp -r scripts/* "$HOME/.scripts"
 sudo cp theme/cat.png /usr/share/backgrounds/
 cp theme/catppuccin-mocha.theme "$HOME/.local/share/xfce4/terminal/colorschemes"
 cp snowflakes.jpg "$HOME/Images/Wallpapers/"
-cp xfce4-keyboard-shortcuts.xml "$HOME/.config/xfce4/xfconf/xfce-perchannel-xml/"
 cp zshrc "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
