@@ -102,6 +102,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}[5/5] Debloat & nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
+sudo systemctl disable --now NetworkManager-wait-online lvm2-monitor
 DEL_PKGS=(
 	 "celluloid" 
 	 "fingwit" 
