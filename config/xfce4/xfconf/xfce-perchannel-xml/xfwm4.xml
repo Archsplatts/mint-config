@@ -38,7 +38,6 @@
     <property name="raise_with_any_button" type="bool" value="true"/>
     <property name="repeat_urgent_blink" type="bool" value="false"/>
     <property name="resize_opacity" type="int" value="100"/>
-    <property name="restore_on_move" type="bool" value="true"/>
     <property name="scroll_workspaces" type="bool" value="true"/>
     <property name="shadow_delta_height" type="int" value="0"/>
     <property name="shadow_delta_width" type="int" value="0"/>
@@ -54,6 +53,7 @@
     <property name="snap_to_windows" type="bool" value="false"/>
     <property name="snap_width" type="int" value="10"/>
     <property name="theme" type="string" value="Default"/>
+    <property name="tile_on_move" type="bool" value="true"/>
     <property name="title_alignment" type="string" value="center"/>
     <property name="title_font" type="string" value="Ubuntu Nerd Font Medium 11"/>
     <property name="title_horizontal_offset" type="int" value="0"/>
@@ -63,21 +63,25 @@
     <property name="title_vertical_offset_inactive" type="int" value="0"/>
     <property name="toggle_workspaces" type="bool" value="false"/>
     <property name="unredirect_overlays" type="bool" value="true"/>
-    <property name="urgent_blink" type="bool" value="false"/>
     <property name="use_compositing" type="bool" value="true"/>
     <property name="workspace_count" type="int" value="3"/>
-    <property name="wrap_cycle" type="bool" value="true"/>
-    <property name="wrap_layout" type="bool" value="true"/>
-    <property name="wrap_resistance" type="int" value="10"/>
-    <property name="wrap_windows" type="bool" value="true"/>
-    <property name="wrap_workspaces" type="bool" value="false"/>
     <property name="workspace_names" type="array">
       <value type="string" value="I"/>
       <value type="string" value="II"/>
       <value type="string" value="III"/>
       <value type="string" value="Workspace 4"/>
     </property>
-    <property name="tile_on_move" type="bool" value="true"/>
+    <property name="wrap_cycle" type="bool" value="true"/>
+    <property name="wrap_layout" type="bool" value="true"/>
+    <property name="wrap_resistance" type="int" value="10"/>
+    <property name="wrap_windows" type="bool" value="true"/>
+    <property name="wrap_workspaces" type="bool" value="false"/>
+    <property name="margin_top" type="empty"/>
+    <property name="margin_left" type="empty"/>
+    <property name="margin_right" type="empty"/>
+    <property name="margin_bottom" type="empty"/>
+    <property name="restore_on_move" type="bool" value="true"/>
+    <property name="urgent_blink" type="bool" value="false"/>
     <property name="titleless_maximize" type="bool" value="false"/>
     <property name="cycle_preview" type="bool" value="true"/>
     <property name="cycle_tabwin_mode" type="int" value="0"/>
