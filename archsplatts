@@ -31,26 +31,10 @@ sudo nala fetch --country FR --https-only
 sudo nala update
 
 PKGS=(
-	"audacity" 
-	"bat" 
-	"btop" 
-	"chromium" 
-	"du-dust" 
-	"eza"
-	"foliate"
-	"gammastep"
-	"gimp"
-	"micro" 
-	"mintupgrade"
-	"mpv" 
-	"papirus-icon-theme" 
-	"rofi"
-	"starship"
-	"trash-cli"
-	"xfce4-clipman-plugin"
-	"zsh"
-	"zsh-autosuggestions"
-	"zsh-syntax-highlighting"
+	"audacity"  "bat"  "btop"  "chromium"  "du-dust"  "eza" "foliate"
+	"gammastep" "gimp"	"micro" "mintupgrade" "mpv" "papirus-icon-theme" 
+	"rofi" "starship" "trash-cli" "xfce4-clipman-plugin" "zsh"
+	"zsh-autosuggestions" "zsh-syntax-highlighting"
 )
 
 sudo nala install -y "${PKGS[@]}"
@@ -101,13 +85,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 sudo systemctl disable --now NetworkManager-wait-online lvm2-monitor
 
 DEL_PKGS=(
-	 "celluloid" 
-	 "fingwit" 
-	 "hypnotix" 
-	 "mintchat" 
-	 "mintinstall" 
-	 "packagekit" 
-	 "xepub"
+	 "celluloid"  "fingwit"  "hypnotix"  "mintchat"  "mintinstall" 
+	 "packagekit"  "xepub"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
