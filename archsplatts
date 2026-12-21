@@ -29,9 +29,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 sudo apt update && sudo apt upgrade -y
 sudo apt install -y nala
-sudo nala fetch --country FR --https-only
-sudo nala update
-
+ 
 PKGS=(
 	"audacity" "bat" "btop" "chromium" "du-dust" "eza" "foliate"
 	"gammastep" "gimp" "micro" "mintupgrade" "mpv" "papirus-icon-theme" 
@@ -48,7 +46,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 sudo systemctl disable --now \
-bluetooth lvm2-monitor ModemManager NetworkManager-wait-online 
+lvm2-monitor NetworkManager-wait-online 
 
 sudo ufw enable
 echo
@@ -92,9 +90,6 @@ DEL_PKGS=(
 sudo nala remove -y "${DEL_PKGS[@]}"
 
 sudo apt autoremove -y
-
-cd "$HOME"
-sudo rm -rf "$HOME/mint-config"
 echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
