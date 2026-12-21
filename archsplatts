@@ -40,12 +40,14 @@ PKGS=(
 sudo nala install -y "${PKGS[@]}"
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Pare-feu${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo ufw enable
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
@@ -92,6 +94,7 @@ sudo apt autoremove -y
 
 cd "$HOME"
 sudo rm -rf "$HOME/mint-config"
+echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
 echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
