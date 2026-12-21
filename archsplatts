@@ -33,8 +33,8 @@ sudo nala update
 PKGS=(
 	"audacity" "bat" "btop" "chromium" "du-dust" "eza" "foliate"
 	"gammastep" "gimp" "micro" "mintupgrade" "mpv" "papirus-icon-theme" 
-	"rofi" "starship" "trash-cli" "xfce4-clipman-plugin" "zsh"
-	"zsh-autosuggestions" "zsh-syntax-highlighting"
+	"printer-driver-escpr" "rofi" "starship" "trash-cli" "xfce4-clipman-plugin" 
+	"zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
 )
 
 sudo nala install -y "${PKGS[@]}"
@@ -42,11 +42,8 @@ sudo nala install -y "${PKGS[@]}"
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}II.Pilote Epson & pare-feu${NC}"
+echo -e "${JAUNE}II.Pare-feu${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
-
-cd "$HOME/mint-config/"
-sudo apt install -y ./epson-inkjet-printer-escpr_1.8.10-1_amd64.deb
 
 sudo ufw enable
 sudo systemctl enable ufw
