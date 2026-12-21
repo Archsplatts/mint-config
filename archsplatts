@@ -78,7 +78,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 echo -e "${JAUNE}IV.Debloat & nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
-sudo systemctl disable --now NetworkManager-wait-online lvm2-monitor
+sudo systemctl disable --now \
+bluetooth ModemManager NetworkManager-wait-online lvm2-monitor
 
 DEL_PKGS=(
 	 "celluloid" "fingwit" "hypnotix" "libreoffice-common" "mintchat" 
