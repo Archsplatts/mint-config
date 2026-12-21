@@ -79,7 +79,16 @@ chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}IV.Debloat & nettoyage${NC}"
+echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+
+git clone https://github.com/catppuccin/papirus-folders.git
+cd papirus-folders
+sudo cp -r src/* /usr/share/icons/Papirus 
+echo
+
+echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${JAUNE}V.Debloat & nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 DEL_PKGS=(
@@ -90,15 +99,6 @@ DEL_PKGS=(
 sudo nala remove -y "${DEL_PKGS[@]}"
 
 sudo apt autoremove -y
-echo
-
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}V.Catppuccin papirus folders${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
-
-git clone https://github.com/catppuccin/papirus-folders.git
-cd papirus-folders
-sudo cp -r src/* /usr/share/icons/Papirus 
 echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
