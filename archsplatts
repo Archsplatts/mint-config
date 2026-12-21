@@ -46,7 +46,6 @@ echo -e "${JAUNE}II.Pare-feu${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo ufw enable
-sudo systemctl enable ufw
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
