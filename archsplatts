@@ -21,6 +21,8 @@ if [ -t 0 ]; then
     read -p "Appuyez sur Entrée pour continuer... "
 fi   
 
+echo 
+
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}I.Installation des paquets${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
