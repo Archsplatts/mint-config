@@ -81,8 +81,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 sudo systemctl disable --now NetworkManager-wait-online lvm2-monitor
 
 DEL_PKGS=(
-	 "celluloid" "fingwit" "hypnotix" "mintchat" "mintinstall" 
-	 "packagekit" "xepub"
+	 "celluloid" "fingwit" "hypnotix" "libreoffice-common" "mintchat" 
+	 "mintinstall" "packagekit" "thunderbird" "xepub"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
