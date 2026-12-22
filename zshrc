@@ -6,6 +6,7 @@ export MICRO_TRUECOLOR=1
 alias add="sudo nala install -y"
 alias clean="sudo apt autoremove"
 alias del="sudo nala purge"
+alias full="sudo apt update && sudo apt full-upgrade"
 alias listup="apt list --upgradable"
 alias search="nala search"
 alias update="sudo apt update && sudo apt upgrade"
