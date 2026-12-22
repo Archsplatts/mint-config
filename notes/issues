@@ -1,1 +1,9 @@
-Si bat ne reconnait pas le thème: bat cache --build
+# Bat
+bat cache --build (si thème non reconnu)
+
+# Epson
+Si l'impression sort des pages blanches ou des caractères erronés, installer le .deb officiel Epson (epson-inkjet-printer-escpr) 
+depuis le Epson Download Center à la place du paquet des dépôts. ⁠
+
+Pour le scan en USB, si Simple Scan ne détecte pas le scanner, installer libsane-extras et sane-utils ; 
+un redémarrage (PC + imprimante allumée avant le boot) résout souvent les détections capricieuses.
