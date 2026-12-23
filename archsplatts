@@ -33,7 +33,7 @@ sudo apt install -y nala
 PKGS=(
 	"audacity" "bat" "bookworm" "btop" "chromium" "du-dust" "eza"
 	"gammastep" "gimp" "micro" "mintupgrade" "mpv" "papirus-icon-theme" 
-	"printer-driver-escpr" "rofi" "starship" "trash-cli" "xfce4-clipman-plugin" 
+	"printer-driver-escpr" "rofi" "starship" "trash-cli" 
 	"zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
 )
 
