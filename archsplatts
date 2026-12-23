@@ -31,7 +31,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install -y nala
  
 PKGS=(
-	"audacity" "bat" "btop" "chromium" "du-dust" "eza" "foliate"
+	"audacity" "bat" "bookworm" "btop" "chromium" "du-dust" "eza"
 	"gammastep" "gimp" "micro" "mintupgrade" "mpv" "papirus-icon-theme" 
 	"printer-driver-escpr" "rofi" "starship" "trash-cli" "xfce4-clipman-plugin" 
 	"zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
