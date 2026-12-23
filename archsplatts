@@ -93,9 +93,9 @@ echo -e "${JAUNE}V.Debloat & nettoyage${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 DEL_PKGS=(
-	 "celluloid" "clockenstein-clocks" "fingwit" "hypnotix" 
-	 "libreoffice-common" "mintchat" "mintinstall" "packagekit" 
-	 "sticky" "thunderbird" "xepub" "xfce4-dict"
+	 "celluloid" "clockenstein-clocks" "fingwit" "flatpak" 
+	 "hypnotix" "libreoffice-common" "mintchat" "mintinstall" 
+	 "packagekit" "sticky" "thunderbird" "xepub" "xfce4-dict"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
