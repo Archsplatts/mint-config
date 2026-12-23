@@ -46,7 +46,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
 sudo systemctl disable --now \
-lvm2-monitor NetworkManager-wait-online 
+avahi-daemon avahi-daemon.socket bluetooth \
+lvm2-monitor ModemManager NetworkManager-wait-online 
 
 sudo ufw enable
 echo
