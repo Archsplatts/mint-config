@@ -1,0 +1,2 @@
+Pour mettre à jour le système, appuyer sur windows + u
+(Lance la commande sudo apt update && sudo apt upgrade)
