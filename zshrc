@@ -13,10 +13,8 @@ alias update="sudo apt update && sudo apt upgrade"
 
 #   UTILS
 alias bat="batcat"
-alias batz="bat $HOME/.zshrc"
 alias c="clear"
 alias cdt="cd $HOME/Téléchargements"
-alias class="xprop | grep WM_CLASS"
 alias ff="fastfetch"
 alias fm="yazi"
 alias ls="eza --icons --group-directories-first"
