@@ -2,10 +2,6 @@
 Principal (Adrien) : https://mirrors.univ-reims.fr/mint
 Base (Resolute) : https://ubuntu.univ-reims.fr/ubuntu
 
-# Nala
-sudo nala fetch --country FR --https-only
-(sélectionner les trois premiers)
-
 # Installer un .deb
 cdt (ou clique droit dans $HOME/Téléchargements/ ouvrir un terminal ici)
 sudo apt install -y ./<nom_du_paquet>
