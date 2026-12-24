@@ -35,7 +35,7 @@ mainbox { padding: 14px; }
 window {
     background-color: rgba(30,30,46,0.90);
     border: 3px;
-    border-color: @lavender;
+    border-color: @blue;
     border-radius: 8px;
     margin: 0px 0px 0px 8px;
     transparency: "real";
