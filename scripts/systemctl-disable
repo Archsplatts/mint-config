@@ -1,9 +1,0 @@
-#!/bin/bash
-
-SERVICES=(
-  lvm2-monitor NetworkManager-wait-online
-)
-
-for svc in "${SERVICES[@]}"; do
-  sudo systemctl disable --now "$svc" 2>/dev/null || true
-done
