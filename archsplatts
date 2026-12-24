@@ -87,7 +87,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 git clone https://github.com/catppuccin/papirus-folders.git
 cd papirus-folders
-sudo cp -r src/* /usr/share/icons/Papirus 
+sudo cp -r src/* /usr/share/icons/Papirus
+"$HOME/.scripts/papirus-folders" -C cat-mocha-blue
 echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
