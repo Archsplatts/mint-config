@@ -6,6 +6,10 @@ Base (Resolute) : https://ubuntu.univ-reims.fr/ubuntu
 sudo nala fetch --country FR --https-only
 (sélectionner les trois premiers)
 
+# Installer un .deb
+cdt (ou clique droit dans $HOME/Téléchargements/ ouvrir un terminal ici)
+sudo apt install -y ./<nom_du_paquet>
+
 # Discord
 https://discord.com/
 
