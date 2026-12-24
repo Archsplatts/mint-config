@@ -27,8 +27,8 @@ alias zshrc="micro $HOME/.zshrc && source $HOME/.zshrc"
 
 ## History file for zsh
 HISTFILE=~/.zsh_history
-HISTSIZE=10000
-SAVEHIST=10000
+HISTSIZE=2000
+SAVEHIST=2000
 setopt HIST_IGNORE_ALL_DUPS
 
 bindkey '^[[3~' delete-char
