@@ -45,9 +45,11 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
-sudo systemctl disable --now \
-avahi-daemon avahi-daemon.socket bluetooth \
-lvm2-monitor ModemManager NetworkManager-wait-online 
+for svc in avahi-daemon avahi-daemon.socket bluetooth \
+           lvm2-monitor ModemManager NetworkManager-wait-online; do
+    sudo systemctl disable --now "$svc" 2>/dev/null || \
+        echo "  ⚠ $svc : non trouvé, ignoré"
+done
 
 sudo ufw enable
 echo
