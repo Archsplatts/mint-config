@@ -97,7 +97,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 DEL_PKGS=(
 	 "celluloid" "clockenstein-clocks" "fingwit" "flatpak" 
 	 "hypnotix" "libreoffice-common" "mintchat" "mintinstall" 
-	 "packagekit" "sticky" "thunderbird" "xepub" "xfce4-dict"
+	 "packagekit" "plymouth" "sticky" "thunderbird" "xepub" 
+	 "xfce4-dict"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
