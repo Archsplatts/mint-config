@@ -1,0 +1,6 @@
+add <paquet>       installer un paquet
+del <paquet>       supprimer un paquet
+search <paquet>    rechercher un paquet dans les dépots
+
+cdt                se déplacer dans le dossier Téléchargements
+ff                 informations système et matériel
