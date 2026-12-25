@@ -31,7 +31,8 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install -y nala
 
 APPS=(
-	"audacity" "bookworm" "chromium" "gimp" "ristretto" "vlc"
+	"audacity" "bookworm" "chromium" "galculator" "gimp" 
+	"ristretto" "vlc"
 )
 
 MISC=(
@@ -101,8 +102,8 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 DEL_PKGS=(
 	 "celluloid" "clockenstein-clocks" "fingwit" "flatpak" 
-	 "hypnotix" "mintchat" "mintinstall" "packagekit" "plymouth" 
-	 "sticky" "thunderbird" "xepub" "xfce4-dict" "xviewer"
+	 "gnome-calc" "hypnotix" "mintchat" "mintinstall" "packagekit" 
+	 "plymouth" "sticky" "thunderbird" "xepub" "xfce4-dict" "xviewer"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
