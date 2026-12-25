@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Calcurse
+Exec=xfce4-terminal -x calcurse
+Categories=Office
+Icon=lucide-calendar-symbolic
+Comment=Calendrier rapide en terminal

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Web menu
+Exec=/home/$USER/.config/rofi/scripts/web-menu
+Icon=kali-web-application-trans
+Categories=Network
+Comment=Favoris internet
