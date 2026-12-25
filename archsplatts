@@ -64,6 +64,7 @@ echo -e "${JAUNE}III.Copie des dotfiles${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 mkdir -p "$HOME/.config"
+mkdir -p "$HOME/.local/share/applications"
 mkdir -p "$HOME/.local/share/fonts"
 mkdir -p "$HOME/.local/share/themes"
 mkdir -p "$HOME/.local/share/xfce4/terminal/colorschemes"
@@ -75,6 +76,7 @@ mkdir -p "$HOME/Notes"
 
 cd "$HOME/mint-config/"
 
+cp -r applications/* "$HOME/.local/share/applications/"
 cp -r config/* "$HOME/.config/"
 cp -r notes/* "$HOME/Notes/"
 cp -r scripts/* "$HOME/.scripts"
