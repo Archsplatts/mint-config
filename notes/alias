@@ -1,8 +1,7 @@
 add <paquet>       installer un paquet
-clean              supprimer les paquets orphelins
+clean              supprimer les paquets orphelins & vider le cache 
 del <paquet>       supprimer un paquet
 search <paquet>    rechercher un paquet dans les dépots
 
-cal                calendrier (calcurse)
 cdt                se déplacer dans le dossier Téléchargements
 ff                 informations système et matériel
