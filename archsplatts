@@ -31,13 +31,14 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install -y nala
 
 APPS=(
-	"audacity" "bookworm" "chromium" "gimp" "mpv"
+	"audacity" "bookworm" "chromium" "gimp" "ristretto" "vlc"
 )
 
 MISC=(
-	 "bat" "btop" "du-dust" "eza" "gammastep" "micro" "mintupgrade"
-	 "papirus-icon-theme" "printer-driver-escpr" "rofi" "starship" 
-	 "trash-cli" "zsh" "zsh-autosuggestions" "zsh-syntax-highlighting"
+	 "bat" "btop" "calcurse" "du-dust" "eza" "gammastep" "micro" 
+	 "mintupgrade" "papirus-icon-theme" "printer-driver-escpr" 
+	 "rofi" "starship" "trash-cli" "zsh" "zsh-autosuggestions" 
+	 "zsh-syntax-highlighting"
 )
 
 sudo nala install -y "${APPS[@]}" "${MISC[@]}"
@@ -101,7 +102,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 DEL_PKGS=(
 	 "celluloid" "clockenstein-clocks" "fingwit" "flatpak" 
 	 "hypnotix" "mintchat" "mintinstall" "packagekit" "plymouth" 
-	 "sticky" "thunderbird" "xepub" "xfce4-dict"
+	 "sticky" "thunderbird" "xepub" "xfce4-dict" "xviewer"
 )
 
 sudo nala remove -y "${DEL_PKGS[@]}"
