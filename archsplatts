@@ -50,8 +50,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
-for svc in avahi-daemon avahi-daemon.socket \
-           lvm2-monitor ModemManager NetworkManager-wait-online; do
+for svc in lvm2-monitor ModemManager NetworkManager-wait-online; do
     sudo systemctl disable --now "$svc" 2>/dev/null || \
         echo "  ⚠ $svc : non trouvé, ignoré"
 done
