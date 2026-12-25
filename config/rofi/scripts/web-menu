@@ -1,0 +1,34 @@
+#!/bin/bash
+
+options="Ask Brave\0icon\x1fbrave
+Instagram\0icon\x1finstagram
+Metalorgie\0icon\x1fguitarix
+Pinterest\0icon\x1f/usr/share/icons/Mint-Y/apps/32/web-pinterest.png
+Wiki\0icon\x1fmintstick-logo-ubuntu
+Youtube\0icon\x1fyoutube"
+
+selection=$(echo -e "$options" | rofi -dmenu -show-icons -icon-theme "Papirus" -config ~/.config/rofi/web-menu.rasi)
+
+if [[ -n "$selection" ]]; then
+    case "$selection" in
+
+   		"Ask Brave")
+   		   	firefox https://search.brave.com/ask 
+			;;
+		"Instagram")
+			firefox https://www.instagram.com/
+			;;
+		"Metalorgie")
+			firefox https://www.metalorgie.com/
+            ;;
+        "Pinterest")
+            firefox https://fr.pinterest.com/
+            ;;
+        "Wiki")
+            firefox https://doc.ubuntu-fr.org/
+            ;;
+        "Youtube")                    
+            firefox https://www.youtube.com
+            ;; 
+    esac
+fi   
