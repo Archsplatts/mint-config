@@ -3,3 +3,7 @@ bat cache --build (si thème non reconnu)
 
 # Epson
 epsonscan2 --set-ip <numéro.ip>
+
+# /etc/fstab
+default,noatime (/ & /boot)
+sudo systemctl daemon-reload
