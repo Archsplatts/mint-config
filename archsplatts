@@ -43,6 +43,7 @@ MISC=(
 )
 
 sudo nala install -y "${APPS[@]}" "${MISC[@]}"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Shell & services${NC}"
@@ -86,6 +87,7 @@ cp zshrc "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
@@ -118,3 +120,4 @@ echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
 echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
 
 echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo
