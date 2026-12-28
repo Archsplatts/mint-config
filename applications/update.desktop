@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Exec=/home/$USER/.scripts/update
+Exec=xfce4-terminal -x bash -c "/home/$USER/.scripts/update"
 Icon=mintupdate-checking
 Name=Archsplatts update
 Categories=System
