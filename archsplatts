@@ -18,14 +18,10 @@ echo -e "${VERT}                              ▀                          ${NC}
 echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts Linux Mint 27!${NC}\n"
 
 if [ -t 0 ]; then
-    read -p "Appuyez sur Entrée pour continuer... "
+    read -p "Appuyez sur Entrée pour continuer..."; echo
 fi   
 
-echo 
-
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}I.Installation des paquets${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Installation des paquets...${NC}\n"
 
 sudo apt update && sudo apt upgrade -y
 sudo apt install -y nala
@@ -42,12 +38,9 @@ MISC=(
 	 "zsh-syntax-highlighting"
 )
 
-sudo nala install -y "${APPS[@]}" "${MISC[@]}"
-echo
+sudo nala install -y "${APPS[@]}" "${MISC[@]}"; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}II.Shell & services${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Shell & services...${NC}\n"
 
 chsh -s /bin/zsh || echo "Changez le shell manuellement"
 
@@ -56,12 +49,9 @@ for svc in lvm2-monitor ModemManager NetworkManager-wait-online; do
         echo "  ⚠ $svc : non trouvé, ignoré"
 done
 
-sudo ufw enable
-echo
+sudo ufw enable; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}III.Copie des dotfiles${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Copie des dotfiles...${NC}\n"
 
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
@@ -89,19 +79,14 @@ chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}IV.Catppuccin papirus folders${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Catppuccin papirus folders${NC}\n"
 
 git clone https://github.com/catppuccin/papirus-folders.git
 cd papirus-folders
 sudo cp -r src/* /usr/share/icons/Papirus
-"$HOME/.scripts/papirus-folders" -C cat-mocha-blue
-echo
+"$HOME/.scripts/papirus-folders" -C cat-mocha-blue; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}V.Debloat & nettoyage${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Debloat & nettoyage...${NC}\n"
 
 DEL_PKGS=(
 	 "celluloid" "clockenstein-clocks" "fingwit" "flatpak" 
@@ -112,12 +97,8 @@ DEL_PKGS=(
 
 sudo nala remove -y "${DEL_PKGS[@]}"
 
-sudo apt autoremove -y
-echo
+sudo apt autoremove -y; echo
 
-echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
-echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
-echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
-echo
+echo -e "${JAUNE}  Redémarrer le système pour appliquer tous les changements.${NC}\n"
