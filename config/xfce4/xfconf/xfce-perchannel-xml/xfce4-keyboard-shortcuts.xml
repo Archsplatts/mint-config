@@ -50,7 +50,7 @@
       <property name="&lt;Super&gt;s" type="string" value="pavucontrol"/>
       <property name="&lt;Super&gt;b" type="string" value="exo-open --launch WebBrowser"/>
       <property name="&lt;Super&gt;Escape" type="string" value="xfce4-terminal -x btop"/>
-      <property name="&lt;Super&gt;u" type="string" value=".scripts/update"/>
+      <property name="&lt;Super&gt;u" type="string" value="xfce4-terminal -x bash -c '.scripts/update'"/>
       <property name="&lt;Super&gt;m" type="string" value=".scripts/maintenance-launch"/>
     </property>
   </property>
