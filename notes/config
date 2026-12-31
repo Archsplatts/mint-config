@@ -7,3 +7,7 @@ epsonscan2 --set-ip <numéro.ip>
 # /etc/fstab
 default,noatime (/ & /boot)
 sudo systemctl daemon-reload
+
+# Geekom
+Supr pour accéder au bios, désactiver Secure Boot, F10 (sauvegarder)
+F7 sélectionner la clé USB
