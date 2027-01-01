@@ -5,7 +5,7 @@ NC='\033[0m'
 VERT='\033[1;32m'
 
 echo
-echo -e "${VERT}=== Script de mise à jour Mint 27 ===${NC}\n"
+echo -e "${VERT}=== Script de mise à jour Linux Mint ===${NC}\n"
 
 echo -e "${JAUNE}>>> Recherche de mises à jour...${NC}\n"
 sudo apt update && sudo apt upgrade
